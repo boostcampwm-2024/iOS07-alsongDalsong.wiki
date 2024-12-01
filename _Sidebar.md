@@ -9,3 +9,4 @@
 - [회의록](https://mature-browser-f84.notion.site/4b7bda54a5ac491d91544fcd79696678?v=85935474280443d586a86004e638405d&pvs=4)
 - [데일리 스크럼](https://mature-browser-f84.notion.site/12de7c2fd62b80b6a89cd7a3fb27cd6b?v=12de7c2fd62b8170a335000c73da2d55&pvs=4)
 - [회고록](https://mature-browser-f84.notion.site/12de7c2fd62b80ce8057def3469fcec2?v=12de7c2fd62b81e3b33d000c44c7cf43&pvs=4)
+- [발표자료] (https://mature-browser-f84.notion.site/131e7c2fd62b807b9b5bffd2b079e578)
