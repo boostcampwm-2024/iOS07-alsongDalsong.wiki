@@ -14,15 +14,15 @@
 
 오디오 및 비디오 자산을 다루고, 기기 카메라를 제어하며, 오디오를 처리하고, 시스템 오디오 상호작용을 구성합니다.
 
-## **[Overview](https://developer.apple.com/documentation/avfoundation#overview)**(https://developer.apple.com/documentation/avfoundation#overview)
+## **[Overview](https://developer.apple.com/documentation/avfoundation#overview)**
 
 AVFoundation combines several major technology areas that together encompass a wide range of tasks for inspecting, playing, capturing, and processing audiovisual media on Apple platforms.
 
 AVFoundation은 Apple 플랫폼에서 오디오비주얼 미디어를 검사, 재생, 캡처 및 처리하기 위한 광범위한 작업을 포괄하는 여러 주요 기술 영역을 결합한 프레임워크입니다.
 
-## **[Topics](https://developer.apple.com/documentation/avfoundation#topics)**(https://developer.apple.com/documentation/avfoundation#topics)
+## **[Topics](https://developer.apple.com/documentation/avfoundation#topics)**
 
-### **[Essentials](https://developer.apple.com/documentation/avfoundation#4452828)**(https://developer.apple.com/documentation/avfoundation#4452828)
+### **[Essentials](https://developer.apple.com/documentation/avfoundation#4452828)**
 
 [AVFoundation updates](https://developer.apple.com/documentation/updates/avfoundation)
 
@@ -32,9 +32,9 @@ AVFoundation의 중요한 변경 사항에 대해 알아봅니다.
 
 ---
 
-### **[Common](https://developer.apple.com/documentation/avfoundation#3643888)**(https://developer.apple.com/documentation/avfoundation#3643888)
+### **[Common](https://developer.apple.com/documentation/avfoundation#3643888)**
 
-[Media assets 미디어 에셋](https://www.notion.so/Media-assets-12de7c2fd62b80ce93f5e847f4b7ae21?pvs=21)(https://www.notion.so/Media-assets-12de7c2fd62b80ce93f5e847f4b7ae21?pvs=21)
+[Media assets 미디어 에셋](https://www.notion.so/Media-assets-12de7c2fd62b80ce93f5e847f4b7ae21?pvs=21)
 
 Load media assets from files and streams to inspect their attributes, tracks, and embedded metadata.
 
@@ -46,7 +46,7 @@ Read images from video, export to alternative formats, and perform sample-level 
 
 비디오에서 이미지를 읽고, 다른 형식으로 내보내고, 미디어 데이터의 샘플 수준 읽기 및 쓰기를 수행할 수 있습니다.
 
-[Media types and utilities 미디어 타입 및 유틸리티](https://www.notion.so/Media-types-and-utilities-12de7c2fd62b806c88b1fb0922bb06b2?pvs=21)(https://www.notion.so/Media-types-and-utilities-12de7c2fd62b806c88b1fb0922bb06b2?pvs=21)
+[Media types and utilities 미디어 타입 및 유틸리티](https://www.notion.so/Media-types-and-utilities-12de7c2fd62b806c88b1fb0922bb06b2?pvs=21)
 
 Identify the types of content and file formats that AVFoundation supports.
 
@@ -66,7 +66,7 @@ Configure audio processing settings using standard key and value constants.
 
 ---
 
-### **[Playback 재생](https://developer.apple.com/documentation/avfoundation#2863976)**(https://developer.apple.com/documentation/avfoundation#2863976)
+### **[Playback 재생](https://developer.apple.com/documentation/avfoundation#2863976)**
 
 [Media playback 미디어 재생](https://www.notion.so/Media-playback-12de7c2fd62b807a9b78c1316a4ae9a2?pvs=21)
 
