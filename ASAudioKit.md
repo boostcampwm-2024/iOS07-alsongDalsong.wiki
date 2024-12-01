@@ -34,17 +34,15 @@ func startTTSPlaying(lyrics: String) {}
 
 ## 함수
     
-    ### 오디오 합성
+### 오디오 합성
+```swift
+func synthesizingAudio(records: [Data]) -> Data {}
+```
     
-    ```swift
-    func synthesizingAudio(records: [Data]) -> Data {}
-    ```
-    
-    ### 오디오 변조
-    
-    ```swift
-    func modulatingAudio(record: Data) -> Data {}
-    ```
+### 오디오 변조
+```swift
+func modulatingAudio(record: Data) -> Data {}
+```
     
 
 # ASAudioRecorder
