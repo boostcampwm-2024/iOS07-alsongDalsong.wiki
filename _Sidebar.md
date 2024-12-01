@@ -15,4 +15,4 @@
 - [✨ 기획](https://github.com/boostcampwm-2024/iOS07-alsongDalsong/wiki/%E2%9C%A8-%EA%B8%B0%ED%9A%8D)
 - [📰 용어 정리](https://github.com/boostcampwm-2024/iOS07-alsongDalsong/wiki/%F0%9F%93%B0-%EC%9A%A9%EC%96%B4-%EC%A0%95%EB%A6%AC)
 - [📄 피쳐 리스트](https://github.com/boostcampwm-2024/iOS07-alsongDalsong/wiki/%F0%9F%93%84-%ED%94%BC%EC%B3%90-%EB%A6%AC%EC%8A%A4%ED%8A%B8)
-- [모듈 명세서](https://github.com/boostcampwm-2024/iOS07-alsongDalsong/wiki/%EB%AA%A8%EB%93%88-%EB%AA%85%EC%84%B8%EC%84%9C)
+- [📁 모듈 명세서](https://github.com/boostcampwm-2024/iOS07-alsongDalsong/wiki/%EB%AA%A8%EB%93%88-%EB%AA%85%EC%84%B8%EC%84%9C)
