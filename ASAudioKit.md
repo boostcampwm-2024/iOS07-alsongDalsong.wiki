@@ -67,7 +67,7 @@ func startRecording(url: URL) {}
 (녹음을 담당하는 recorder 객체에 녹음 파일이 어디 저장될 지를 지정할 수 있음)
 ```
     
-### 녹음 종료(n초) n초 후 종료라는 기능은 다른 곳에서 해야 할 것 같음.
+### 녹음 종료
 ```swift
 func stopRecording() -> Data {}
 ```
