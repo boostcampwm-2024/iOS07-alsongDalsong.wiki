@@ -1,7 +1,7 @@
 # ASAudioPlayer
 
 ```swift
-class ASAudioPlayer {
+actor ASAudioPlayer {
     let audioPlayer: AVAudioPlayer?
     let synthesizer: AVSpeechSynthesizer?
 }
@@ -48,7 +48,7 @@ func modulatingAudio(record: Data) -> Data {}
 # ASAudioRecorder
 
 ```swift
-class ASAudioRecorder {
+actor ASAudioRecorder {
 	let recorder: AVAudioRecorder?
 }
 ```
