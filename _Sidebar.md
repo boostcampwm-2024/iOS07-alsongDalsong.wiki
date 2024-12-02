@@ -32,6 +32,8 @@
 - [❗ Music Kit Data Request 에러](https://github.com/boostcampwm-2024/iOS07-alsongDalsong/wiki/%E2%9D%97-Music-Kit-%08Data-Request-%EC%97%90%EB%9F%AC)
 - [❗ DI Container 에서 생성한 인스턴스가 동시에 존재 하는 이슈](https://github.com/boostcampwm-2024/iOS07-alsongDalsong/wiki/%E2%9D%97-DI-Container-%EC%97%90%EC%84%9C-%EC%83%9D%EC%84%B1%ED%95%9C-%EC%9D%B8%EC%8A%A4%ED%84%B4%EC%8A%A4%EA%B0%80-%EB%8F%99%EC%8B%9C%EC%97%90-%EC%A1%B4%EC%9E%AC-%ED%95%98%EB%8A%94-%EC%9D%B4%EC%8A%88)
 
+## 📔 학습 정리
+- []()
 ## 🪄 QA
 - [🤨 1차 QA](https://github.com/boostcampwm-2024/iOS07-alsongDalsong/wiki/%F0%9F%A4%A8-1%EC%B0%A8-QA)
 
