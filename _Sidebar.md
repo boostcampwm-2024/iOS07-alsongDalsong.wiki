@@ -35,6 +35,12 @@
 ## 📔 학습 정리
 - [📖 Swift Concurrency](https://github.com/boostcampwm-2024/iOS07-alsongDalsong/wiki/%E2%99%BA-Swift-Concurrency)
 - [📖 AVFoundation](https://github.com/boostcampwm-2024/iOS07-alsongDalsong/wiki/%F0%9F%8C%90-AVFoundation)
+- [📖 AVAudioRecorder](https://github.com/boostcampwm-2024/iOS07-alsongDalsong/wiki/%F0%9F%8E%99%EF%B8%8FAVAudioRecorder)
+- [📖 MusicKit](https://github.com/boostcampwm-2024/iOS07-alsongDalsong/wiki/%F0%9F%8E%B5MusicKit)
+- [📖 OAuth](https://github.com/boostcampwm-2024/iOS07-alsongDalsong/wiki/%F0%9F%94%90OAuth)
+- [📖 Tuist](https://github.com/boostcampwm-2024/iOS07-alsongDalsong/wiki/%F0%9F%94%A7Tuist)
+- [📖 actor](https://github.com/boostcampwm-2024/iOS07-alsongDalsong/wiki/%F0%9F%99%8B%E2%80%8D%E2%99%82%EF%B8%8Factor)
+- [📖 fastlane](https://github.com/boostcampwm-2024/iOS07-alsongDalsong/wiki/%F0%9F%9A%80-fastlane)
 
 ## 🪄 QA
 - [🤨 1차 QA](https://github.com/boostcampwm-2024/iOS07-alsongDalsong/wiki/%F0%9F%A4%A8-1%EC%B0%A8-QA)
