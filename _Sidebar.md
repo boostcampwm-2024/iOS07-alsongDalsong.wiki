@@ -34,6 +34,8 @@
 
 ## 📔 학습 정리
 - [📖 Swift Concurrency](https://github.com/boostcampwm-2024/iOS07-alsongDalsong/wiki/%E2%99%BA-Swift-Concurrency)
+- [📖 AVFoundation](https://github.com/boostcampwm-2024/iOS07-alsongDalsong/wiki/%F0%9F%8C%90-AVFoundation)
+
 ## 🪄 QA
 - [🤨 1차 QA](https://github.com/boostcampwm-2024/iOS07-alsongDalsong/wiki/%F0%9F%A4%A8-1%EC%B0%A8-QA)
 
