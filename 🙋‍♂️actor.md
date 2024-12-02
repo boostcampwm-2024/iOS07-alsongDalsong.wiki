@@ -125,4 +125,64 @@ extension Counter {
 
 이때, 메서드에 따로 `async` 키워드를 달아주지 않더라도, 알아서 잘해준다.
 
-## isolated, nonisolated
+## isolated
+
+만약 Counter를 매개변수로 받는 함수가 있다고 치자.
+
+```swift
+func double(counter: Counter) {
+	counter.count *= 2
+}
+```
+
+당연히 이 코드는 오류가 발생한다. counter의 count는 `actor-isolated` 프로퍼티라 외부에서 참조 될 수 없다.
+
+이걸 해결 하려면 double 함수가 `actor-isolated` 함수가 되어주면 된다.
+
+### how?
+
+방법은 간단하다.
+
+```swift
+func double(isolated counter: Counter) {
+	counter.count *= 2
+}
+```
+
+이런 식으로 간단하게 `isolated` 키워드를 넣어줌으로써 double 함수는 isolated Context를 가지게 된다.
+
+## nonisolated
+
+기존 actor 내부의 값에 접근하려면 `await` 키워드를 이용해 데이터 레이스가 발생하지 않을 시점에 접근 할 수 있게 해주었다.(비동기)
+
+하지만 이걸 동기적으로 참조할 필요가 있다면, `nonisolated` 키워드를 사용하면 된다.
+
+```swift
+actor Counter {
+	var count: Int = 0
+	nonisolated let name: String = "hello"
+	
+	func increase(diffCounter: Counter) {
+		self.count += 1
+		await diffCounter.decrease()
+	}
+}
+
+extension Counter {
+	func decrease() {
+		self.count -= 1
+	}
+}
+
+//기존
+let name = await Counter.name
+//nonisolated 적용 시
+let name = Counter.name
+print(name)
+```
+
+이런 식으로 await을 사용하지 않고, 동기적 참조가 가능해진다.
+
+다만 `var` 에 적용 시에는 불가하다. 당연하다. `data race`가 발생할 수 있기 때문이다.
+
+let의 경우 읽으면 그만이지만 var의 경우 수정도 가능해져 버려 `data race` 를 막을 수 없게 된다.
