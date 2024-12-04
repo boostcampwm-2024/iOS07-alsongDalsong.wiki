@@ -1,3 +1,5 @@
+> ### 프로젝트 모듈화를 위해 Tuist도입을 고려하고 학습하였으나, xcodeproj 파일을 사용해 협업하는 기회를 갖기 위해 적용하지 않았습니다.
+
 ## 개요
 
 > ***Tuist는 Xcode 프로젝트의 복잡한 부분을 추상화하고 프로젝트 생성*** 을 활용하여 팀이 대규모 모듈형 프로젝트를 ***유지 관리*** 하고 ***최적화하는*** 데 도움이 되는 명령줄 도구입니다 .
@@ -53,7 +55,7 @@ https://mise.jdx.dev/getting-started.html
 
 ### 어떻게 쓰는건데? (이론편)
 
-[📚Tuist Tutorial 공식 문서]  https://docs.tuist.io/tutorials/tuist-tutorials 
+[📚Tuist Tutorial 공식 문서](https://docs.tuist.io/tutorials/tuist-tutorials)
 
 - **첫 프로젝트 생성하기**
     
