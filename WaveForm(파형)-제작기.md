@@ -64,7 +64,8 @@ iOS 최신 기종은 24비트를 지원하고 있습니다!
 
 ### dB의 계산식
 
-![스크린샷 2024-11-22 오후 12.47.29.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/a498922c-6656-4da5-aeeb-25ad11d55a56/0c51a694-1daa-4d9f-a4a1-b075934679e6/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2024-11-22_%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE_12.47.29.png)
+<img src = "https://github.com/user-attachments/assets/254b1d8d-e15f-479c-bc3f-394eb5c77cb7" width ="200">
+
 
 여기서 주목할 것은 P /  Pref 입니다.
 
