@@ -29,6 +29,7 @@
 - [📒 음악 재생 플레이어의 compact 버전 제작기
 ](https://github.com/boostcampwm-2024/iOS07-alsongDalsong/wiki/%EC%9D%8C%EC%95%85-%EC%9E%AC%EC%83%9D-%ED%94%8C%EB%A0%88%EC%9D%B4%EC%96%B4%EC%9D%98-compact-%EB%B2%84%EC%A0%84-%EC%A0%9C%EC%9E%91%EA%B8%B0)
 - [📒 Combine을 이용한 데이터 전달](https://github.com/boostcampwm-2024/iOS07-alsongDalsong/wiki/Combine%EC%9D%84-%ED%99%9C%EC%9A%A9%ED%95%9C-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%A0%84%EB%8B%AC)
+- [📒 파이어베이스를 쓰며 있었던 일]https://github.com/boostcampwm-2024/iOS07-alsongDalsong/wiki/%EC%95%8C%EC%8F%AD%EB%8B%AC%EC%8F%AD%EC%97%90%EC%84%9C-%ED%8C%8C%EC%9D%B4%EC%96%B4%EB%B2%A0%EC%9D%B4%EC%8A%A4-%EC%82%AC%EC%9A%A9%ED%95%98%EB%A9%B4%EC%84%9C-%EC%9E%88%EC%97%88%EB%8D%98-%EC%9D%BC
 
 ## 🚨 트러블 슈팅
 - [❗ Data 끼리의 비교](https://github.com/boostcampwm-2024/iOS07-alsongDalsong/wiki/%E2%9D%97-Data-%EB%81%BC%EB%A6%AC%EC%9D%98-%EB%B9%84%EA%B5%90)
