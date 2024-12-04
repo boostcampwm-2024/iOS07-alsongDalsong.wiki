@@ -61,4 +61,22 @@ viewModel.$currentRecords
 
 row가 이미 있다면 reloadRows로 방어 로직을 작성해주었다.
 
-이렇게 하면 이미 row가 있다면 insert와 같은 raceCondition 문제를 막을 수 있게 된다.
+이렇게 하면 이미 row가 있다면 insert와 같은 raceCondition 문제를 막을 수 있지... 않다...
+
+## 왜?
+
+아주 낮은 확률이나, resultTableView의 Row개수가 records의 개수랑 비교했을 때 작다는 걸 확인한 그 순간에
+
+Row가 생성되어 Data-Race가 발생하게 된다.
+
+그로 인해 해당 Row 자리에는 이미 Row가 있어 insertRows시 에러가 발생하게 된다.
+
+## DiffableDataSource
+
+DiffableDataSource를 이용하면 된다.
+
+간단히 말하자면, snapShot을 통해 들어온 데이터로 테이블 뷰를 구성하고,
+
+이후에 snapShot으로 새로운 데이터가 들어왔을 때, 이전에 찍어주었던 snapShot과 비교하여 새로 들어오거나 변화된 데이터에 대해서만 reload를 진행한다.
+
+마치 reloadData와 동일하게 동작하나, 효율적으로 움직인다고 볼 수 있다.
