@@ -1,3 +1,4 @@
+> 선행자료: [📒 재생/정지 버튼의 상호배타성](https://github.com/boostcampwm-2024/iOS07-alsongDalsong/wiki/AudioHelper-%EC%A0%9C%EC%9E%91%EA%B8%B0#%EC%9E%AC%EC%83%9D%EC%A0%95%EC%A7%80-%EB%B2%84%ED%8A%BC%EC%9D%98-%EC%83%81%ED%98%B8%EB%B0%B0%ED%83%80%EC%84%B1)
 <p align="center">
 <image width="300" src="https://github.com/user-attachments/assets/95accf34-3672-4585-83e6-5ef980e47eae">
 </p>
