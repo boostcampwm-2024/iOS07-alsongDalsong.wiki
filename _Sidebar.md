@@ -23,6 +23,7 @@
 - [WaveForm(파형) 제작기](https://github.com/boostcampwm-2024/iOS07-alsongDalsong/wiki/WaveForm(%ED%8C%8C%ED%98%95)-%EC%A0%9C%EC%9E%91%EA%B8%B0)
 - [프로젝트 구조와 이유](https://github.com/boostcampwm-2024/iOS07-alsongDalsong/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B5%AC%EC%A1%B0%EC%99%80-%EC%9D%B4%EC%9C%A0)
 - [화면 전환(Game NavigationController)](https://github.com/boostcampwm-2024/iOS07-alsongDalsong/wiki/%ED%99%94%EB%A9%B4-%EC%A0%84%ED%99%98(Game-NavigationController))
+- [DIContainer를 사용한 계기](https://github.com/boostcampwm-2024/iOS07-alsongDalsong/wiki/DIContainer%EB%A5%BC-%EC%82%AC%EC%9A%A9%ED%95%98%EA%B2%8C-%EB%90%9C-%EA%B3%84%EA%B8%B0,-%EA%B8%B0%EC%A1%B4%EA%B3%BC-%EB%8B%A4%EB%A5%B8-%EA%B5%AC%EC%A1%B0%EC%9D%98-%EC%9D%B4%EC%9C%A0)
 
 
 ## 🚨 트러블 슈팅
