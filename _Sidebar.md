@@ -21,6 +21,7 @@
 ## 💡 핵심 경험
 - [swift6 도입기 ‐ @unchecked Sendable을 사용해야만 했던 이유](https://github.com/boostcampwm-2024/iOS07-alsongDalsong/wiki/swift6-%EB%8F%84%EC%9E%85%EA%B8%B0-%E2%80%90-@unchecked-Sendable%EC%9D%84-%EC%82%AC%EC%9A%A9%ED%95%B4%EC%95%BC%EB%A7%8C-%ED%96%88%EB%8D%98-%EC%9D%B4%EC%9C%A0)
 - [WaveForm(파형) 제작기](https://github.com/boostcampwm-2024/iOS07-alsongDalsong/wiki/WaveForm(%ED%8C%8C%ED%98%95)-%EC%A0%9C%EC%9E%91%EA%B8%B0)
+- [프로젝트 구조와 이유](https://github.com/boostcampwm-2024/iOS07-alsongDalsong/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B5%AC%EC%A1%B0%EC%99%80-%EC%9D%B4%EC%9C%A0)
 
 
 ## 🚨 트러블 슈팅
