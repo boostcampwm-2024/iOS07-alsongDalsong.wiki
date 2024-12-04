@@ -122,4 +122,4 @@ let newAmplitude = 1.1 * pow(10.0, averagePower / 20.0)
 
 # 짜잔!
 
-![ScreenRecording_11-22-2024 12-57-53_1.gif](https://prod-files-secure.s3.us-west-2.amazonaws.com/a498922c-6656-4da5-aeeb-25ad11d55a56/41b5c941-312e-493d-9844-4ee5e49f80a7/ScreenRecording_11-22-2024_12-57-53_1.gif)
+<img src = "https://github.com/user-attachments/assets/6463c26d-5ff2-4cf4-850f-19581fe0fa22" width ="200">
