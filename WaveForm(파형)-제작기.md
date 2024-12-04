@@ -1,4 +1,4 @@
-![어제 IMG 3192](https://github.com/user-attachments/assets/87810175-5489-43f6-a53c-946c22e98256)
+<img src = "https://github.com/user-attachments/assets/87810175-5489-43f6-a53c-946c22e98256" width ="100">
 
 대충 녹음 시에 이런 파형을 그리는 뷰를 원했습니다!
 
