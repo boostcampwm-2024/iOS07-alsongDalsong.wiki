@@ -18,6 +18,9 @@
 - [📄 피쳐 리스트](https://github.com/boostcampwm-2024/iOS07-alsongDalsong/wiki/%F0%9F%93%84-%ED%94%BC%EC%B3%90-%EB%A6%AC%EC%8A%A4%ED%8A%B8)
 - [📁 모듈 명세서](https://github.com/boostcampwm-2024/iOS07-alsongDalsong/wiki/%EB%AA%A8%EB%93%88-%EB%AA%85%EC%84%B8%EC%84%9C)
 
+## 💡 핵심 경험
+- []
+
 ## 🚨 트러블 슈팅
 - [❗ Data 끼리의 비교](https://github.com/boostcampwm-2024/iOS07-alsongDalsong/wiki/%E2%9D%97-Data-%EB%81%BC%EB%A6%AC%EC%9D%98-%EB%B9%84%EA%B5%90)
 - [❗ 프레임워크 Reference 안잡히는 문제](https://github.com/boostcampwm-2024/iOS07-alsongDalsong/wiki/%E2%9D%97%ED%94%84%EB%A0%88%EC%9E%84%EC%9B%8C%ED%81%AC-Reference-%EC%95%88%EC%9E%A1%ED%9E%88%EB%8A%94-%EB%AC%B8%EC%A0%9C)
