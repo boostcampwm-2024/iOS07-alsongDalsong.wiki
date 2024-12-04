@@ -25,7 +25,7 @@
 - [📒 화면 전환(Game NavigationController)](https://github.com/boostcampwm-2024/iOS07-alsongDalsong/wiki/%ED%99%94%EB%A9%B4-%EC%A0%84%ED%99%98(Game-NavigationController))
 - [📒 DIContainer를 사용한 계기](https://github.com/boostcampwm-2024/iOS07-alsongDalsong/wiki/DIContainer%EB%A5%BC-%EC%82%AC%EC%9A%A9%ED%95%98%EA%B2%8C-%EB%90%9C-%EA%B3%84%EA%B8%B0,-%EA%B8%B0%EC%A1%B4%EA%B3%BC-%EB%8B%A4%EB%A5%B8-%EA%B5%AC%EC%A1%B0%EC%9D%98-%EC%9D%B4%EC%9C%A0)
 - [📒 AudioHelper 제작기
-](https://github.com/boostcampwm-2024/iOS07-alsongDalsong/wiki/%EC%98%A4%EB%94%94%EC%98%A4-%EB%AA%A8%EB%93%88%EC%9D%84-%EC%82%AC%EC%9A%A9%ED%95%98%EA%B8%B0-%EC%9C%84%ED%95%9C-AudioHelper-%EC%A0%9C%EC%9E%91%EA%B8%B0)
+](https://github.com/boostcampwm-2024/iOS07-alsongDalsong/wiki/AudioHelper-%EC%A0%9C%EC%9E%91%EA%B8%B00)
 - [📒 음악 플레이어의 compact 버전 제작기
 ](https://github.com/boostcampwm-2024/iOS07-alsongDalsong/wiki/%EC%9D%8C%EC%95%85-%EC%9E%AC%EC%83%9D-%ED%94%8C%EB%A0%88%EC%9D%B4%EC%96%B4%EC%9D%98-compact-%EB%B2%84%EC%A0%84-%EC%A0%9C%EC%9E%91%EA%B8%B0)
 - [📒 Combine을 이용한 데이터 전달](https://github.com/boostcampwm-2024/iOS07-alsongDalsong/wiki/Combine%EC%9D%84-%ED%99%9C%EC%9A%A9%ED%95%9C-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%A0%84%EB%8B%AC)
