@@ -19,7 +19,7 @@
 - [📁 모듈 명세서](https://github.com/boostcampwm-2024/iOS07-alsongDalsong/wiki/%EB%AA%A8%EB%93%88-%EB%AA%85%EC%84%B8%EC%84%9C)
 
 ## 💡 핵심 경험
-- []
+- [swift6 도입기 ‐ @unchecked Sendable을 사용해야만 했던 이유](https://github.com/boostcampwm-2024/iOS07-alsongDalsong/wiki/swift6-%EB%8F%84%EC%9E%85%EA%B8%B0-%E2%80%90-@unchecked-Sendable%EC%9D%84-%EC%82%AC%EC%9A%A9%ED%95%B4%EC%95%BC%EB%A7%8C-%ED%96%88%EB%8D%98-%EC%9D%B4%EC%9C%A0)
 
 ## 🚨 트러블 슈팅
 - [❗ Data 끼리의 비교](https://github.com/boostcampwm-2024/iOS07-alsongDalsong/wiki/%E2%9D%97-Data-%EB%81%BC%EB%A6%AC%EC%9D%98-%EB%B9%84%EA%B5%90)
