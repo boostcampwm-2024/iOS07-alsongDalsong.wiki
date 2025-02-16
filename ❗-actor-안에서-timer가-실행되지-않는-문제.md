@@ -14,11 +14,11 @@
 
 [Performing a delayed and/or repeating operation in a Swift Actor](https://wadetregaskis.com/performing-a-delayed-and-or-repeating-operation-in-a-swift-actor/)
 
-> Timer relies on [`[RunLoop](https://developer.apple.com/documentation/foundation/runloop/)`](https://developer.apple.com/documentation/foundation/runloop/) (`NSRunLoop`) to actually schedule itself and be executed. `RunLoop`s are *normally* created automatically in most cases and kind of just work magically in the background. <br><br>
+> Timer relies on [`RunLoop`](https://developer.apple.com/documentation/foundation/runloop/) to actually schedule itself and be executed. `RunLoop`s are *normally* created automatically in most cases and kind of just work magically in the background. <br><br>
 타이머는 `RunLoop` 에 의존하여 실제로 자신을 예약하고 실행됩니다. `RunLoop` 는 일반적으로 대부분의 경우 자동으로 생성되며 백그라운드에서 마술처럼 작동합니다.
 > 
 
-> Actors don’t have runloops. More accurately – the magical, mutually-exclusive context in which an actor runs is not a `RunLoop` and does not interact with `RunLoop`s. Actors use a relatively new [`[Executor](https://developer.apple.com/documentation/swift/executor/)`](https://developer.apple.com/documentation/swift/executor/) class family, but at least for now (2022) those are basically useless – literally the only method they have is to add a task to be executed as soon as possible. They provide no way to schedule a task after a delay.<br><br>
+> Actors don’t have runloops. More accurately – the magical, mutually-exclusive context in which an actor runs is not a `RunLoop` and does not interact with `RunLoop`s. Actors use a relatively new [`Executor`](https://developer.apple.com/documentation/swift/executor/) class family, but at least for now (2022) those are basically useless – literally the only method they have is to add a task to be executed as soon as possible. They provide no way to schedule a task after a delay.<br><br>
 액터에는 런루프가 없습니다. 더 정확하게 말하자면, 액터의 상호 배타적인 context는 `RunLoop` 가 아니며, `RunLoop`와 상호작용하지 않습니다. 액터는 비교적 새로운 Executor 클래스 패밀리를 사용하지만, 적어도 지금(2022년)에는 기본적으로 쓸모가 없습니다 - 말 그대로 그들이 가진 유일한 방법은 가능한 한 빨리 실행되는 Task를 추가하는 것입니다. 지금은 일정 시간 후 작업을 예약할 수 있는 방법을 제공하지 않습니다.
 > 
 
