@@ -32,6 +32,6 @@
                 await self?.calculateRecorderAmplitude()
             }
         }
-        ㄷRunLoop.main.add(timer!, forMode: .common)
+        RunLoop.main.add(timer!, forMode: .common)
     }
 ```
