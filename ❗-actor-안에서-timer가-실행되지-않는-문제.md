@@ -12,7 +12,7 @@
     }
 ```
 
-[Performing a delayed and/or repeating operation in a Swift Actor](https://wadetregaskis.com/performing-a-delayed-and-or-repeating-operation-in-a-swift-actor/)
+참고: [Performing a delayed and/or repeating operation in a Swift Actor](https://wadetregaskis.com/performing-a-delayed-and-or-repeating-operation-in-a-swift-actor/) 
 
 > Timer relies on [`RunLoop`](https://developer.apple.com/documentation/foundation/runloop/) to actually schedule itself and be executed. `RunLoop`s are *normally* created automatically in most cases and kind of just work magically in the background. <br><br>
 타이머는 `RunLoop` 에 의존하여 실제로 자신을 예약하고 실행됩니다. `RunLoop` 는 일반적으로 대부분의 경우 자동으로 생성되며 백그라운드에서 마술처럼 작동합니다.
